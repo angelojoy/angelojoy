@@ -1,14 +1,11 @@
 # Angelo Joy
 
-Digital designer working across UX, product and graphic design. Based in Galway, Ireland.
+Digital designer working across UX, product and graphic design. Based in Ireland.
 
 ## Experience
 
-- **Digital Designer (Contract)**, Originate, Dublin · 2026
-- **Marketing Creative (Contract)**, FlexManager, Galway · 2025–2026
-- **Communications Specialist**, Ryan Institute, University of Galway · 2023–2024
-- **Media Designer**, McKinsey & Company, Global Design Team, Bangalore · 2019–2023
-- **Visual Designer & Illustrator**, Freshmills, India · 2019
+- **Digital Designer**, Originate
+- **Media Designer**, McKinsey & Company
 
 ## Projects
 
