@@ -10,12 +10,12 @@ Digital designer based in Dublin, working across **UX, product and graphic desig
 
 | Project | What it is | Live |
 | --- | --- | --- |
-| **[Trace](https://github.com/angelojoywork-sys/Trace-Healthcare)** | A health companion for Ireland: describe a symptom, find the right care, remember every visit. UX case study + working MVP. | [Open](https://trace-health-ie.vercel.app) |
-| **[TidyMate](https://github.com/angelojoywork-sys/TidyMate)** | Shared chores for housemates. No account, no download. Prototype built for user testing. | [Open](https://angelojoywork-sys.github.io/TidyMate/) |
-| **[Outreach assistant](https://github.com/angelojoywork-sys/linkedin-outreach-agent)** | Design study: an assistant that drafts personal intros for new connections, editable by voice. | |
-| **[Photography & video portfolio](https://github.com/angelojoywork-sys/photography-video-portfolio)** | Zoomable gallery, film reels and password-protected client downloads. | |
-| **[Healthbuddy](https://github.com/angelojoywork-sys/healthbuddy)** | Personal AI fitness coach. Work in progress. | |
-| **[angelojoy.com](https://github.com/angelojoywork-sys/angelo-portfolio)** | Source of my portfolio site. | [Open](https://angelojoy.com) |
+| **[Trace](https://github.com/angelojoy/Trace-Healthcare)** | A health companion for Ireland: describe a symptom, find the right care, remember every visit. UX case study + working MVP. | [Open](https://trace-health-ie.vercel.app) |
+| **[TidyMate](https://github.com/angelojoy/TidyMate)** | Shared chores for housemates. No account, no download. Prototype built for user testing. | [Open](https://angelojoy.github.io/TidyMate/) |
+| **[Outreach assistant](https://github.com/angelojoy/linkedin-outreach-agent)** | Design study: an assistant that drafts personal intros for new connections, editable by voice. | |
+| **[Photography & video portfolio](https://github.com/angelojoy/photography-video-portfolio)** | Zoomable gallery, film reels and password-protected client downloads. | |
+| **[Healthbuddy](https://github.com/angelojoy/healthbuddy)** | Personal AI fitness coach. Work in progress. | |
+| **[angelojoy.com](https://github.com/angelojoy/angelo-portfolio)** | Source of my portfolio site. | [Open](https://angelojoy.com) |
 
 ## Tools I use
 
