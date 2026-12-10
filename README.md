@@ -1,22 +1,23 @@
-# Hi, I'm Angelo Joy 👋
+# Angelo Joy
 
-Digital designer based in Dublin, working across **UX, product and graphic design**. I design human-centred products and then build working prototypes to test them with real people.
+Digital designer working across UX, product and graphic design. Based in Galway, Ireland.
 
-- 🎓 MA in Media & Communications, University of Galway · Professional Diploma in UX Design, UX Design Institute
-- 🎨 Portfolio: **[angelojoy.com](https://angelojoy.com)**
-- 💼 LinkedIn: **[angelo-joy](https://www.linkedin.com/in/angelo-joy/)**
+## Experience
 
-## Featured projects
+- **Digital Designer (Contract)**, Originate, Dublin · 2026
+- **Marketing Creative (Contract)**, FlexManager, Galway · 2025–2026
+- **Communications Specialist**, Ryan Institute, University of Galway · 2023–2024
+- **Media Designer**, McKinsey & Company, Global Design Team, Bangalore · 2019–2023
+- **Visual Designer & Illustrator**, Freshmills, India · 2019
 
-| Project | What it is | Live |
-| --- | --- | --- |
-| **[Trace](https://github.com/angelojoy/Trace-Healthcare)** | A health companion for Ireland: describe a symptom, find the right care, remember every visit. UX case study + working MVP. | [Open](https://trace-health-ie.vercel.app) |
-| **[TidyMate](https://github.com/angelojoy/TidyMate)** | Shared chores for housemates. No account, no download. Prototype built for user testing. | [Open](https://angelojoy.github.io/TidyMate/) |
-| **[Outreach assistant](https://github.com/angelojoy/linkedin-outreach-agent)** | Design study: an assistant that drafts personal intros for new connections, editable by voice. | |
-| **[Photography & video portfolio](https://github.com/angelojoy/photography-video-portfolio)** | Zoomable gallery, film reels and password-protected client downloads. | |
-| **[Healthbuddy](https://github.com/angelojoy/healthbuddy)** | Personal AI fitness coach. Work in progress. | |
-| **[angelojoy.com](https://github.com/angelojoy/angelo-portfolio)** | Source of my portfolio site. | [Open](https://angelojoy.com) |
+## Projects
 
-## Tools I use
+- [Trace](https://github.com/angelojoy/Trace-Healthcare): health companion for Ireland. UX case study and working MVP. [Live](https://trace-health-ie.vercel.app)
+- [TidyMate](https://github.com/angelojoy/TidyMate): shared chores for housemates, built for user testing. [Live](https://angelojoy.github.io/TidyMate/)
+- [Outreach assistant](https://github.com/angelojoy/linkedin-outreach-agent): design study for drafting messages to new connections.
+- [Photography & video portfolio](https://github.com/angelojoy/photography-video-portfolio): gallery, film reels and client downloads.
+- [Healthbuddy](https://github.com/angelojoy/healthbuddy): personal fitness coach app, in progress.
 
-Figma · Adobe Creative Suite · After Effects · HTML/CSS/JavaScript · React · Next.js · Astro · Claude Code
+## Links
+
+[angelojoy.com](https://angelojoy.com) · [LinkedIn](https://www.linkedin.com/in/angelo-joy/)
